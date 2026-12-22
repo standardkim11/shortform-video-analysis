@@ -1,0 +1,6 @@
+[
+  {"video_id":"demo_001","title":"[가상] 30초로 보는 참여형 교실 아이디어","channel":"샘플 교육연구소","published_at":"2026-11-10T09:00:00+00:00","views":12500,"likes":420,"comments":32,"duration_seconds":30,"keywords":["교육","에듀테크","교실","참여"],"content_type":"문제 해결형","hook":"수업 중 손을 들지 않는 이유는 무엇일까요?","visual":"질문 자막과 교실 도식의 교차 편집","cta":"다음 수업에 적용할 질문을 댓글로 남기기"},
+  {"video_id":"demo_002","title":"[가상] 가상공간 수업을 준비하는 세 단계","channel":"샘플 디지털교실","published_at":"2026-11-13T09:00:00+00:00","views":8300,"likes":210,"comments":null,"duration_seconds":45,"keywords":["교육","에듀테크","가상공간","체험"],"content_type":"튜토리얼형","hook":"체험 수업 준비, 무엇부터 시작할까요?","visual":"화면 목업과 단계 번호를 크게 표시","cta":"준비 체크리스트 저장하기"},
+  {"video_id":"demo_003","title":"[가상] 교사가 묻는 디지털 수업 Q&A","channel":"샘플 교육연구소","published_at":"2026-11-15T09:00:00+00:00","views":6200,"likes":null,"comments":18,"duration_seconds":60,"keywords":["교육","교사","디지털","질문"],"content_type":"인터뷰형","hook":"디지털 도구를 쓰면 준비 시간이 늘어나나요?","visual":"질문 카드와 답변자 클로즈업","cta":"다음 편에서 다룰 질문 남기기"},
+  {"video_id":"demo_004","title":"[가상] 학습자가 직접 고르는 체험 미션","channel":"샘플 메이커스","published_at":"2026-11-20T09:00:00+00:00","views":18000,"likes":580,"comments":65,"duration_seconds":25,"keywords":["교육","체험","미션","참여"],"content_type":"챌린지형","hook":"여러분은 어떤 미션을 먼저 고르시겠어요?","visual":"두 가지 미션 카드와 선택 화면 목업","cta":"선택한 미션 번호를 댓글로 남기기"}
+]

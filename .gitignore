@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+data/*
+!data/samples.json
+*.db*
+*.sqlite*
+*.csv
+*.jsonl
+*.zip
+.streamlit/secrets.toml
+*.log
